@@ -1,0 +1,6 @@
+{
+  "name": "K Point Counselling Centre",
+  "description": "Premium multilingual counselling and psychological support by Dr. Kumaran K, helping individuals navigate emotional, relationship, career, and disability-related challenges.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
